@@ -154,7 +154,7 @@ LEARN → BUILD → BREAK → DEBUG → SHIP
 
 <sub>A student mobility concept to compare public transit by cost, journey time, transfers and full door-to-door travel.</sub>
 
-<sub><a href="https://app.notion.com/p/4014abd4e7e280a9a462c76735e22acc">Case Study</a> · <a href="https://www.figma.com/design/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=0-1">Design</a> · <a href="https://www.figma.com/design/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=0-1&t=owH7YOdU21LyTyrD-1">Prototype</a></sub>
+<sub><a href="https://app.notion.com/p/4014abd4e7e280a9a462c76735e22acc">Case Study</a> · <a href="https://www.figma.com/design/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=0-1">Design</a> · <a href="https://www.figma.com/proto/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=5-35319&t=h59dlGyQozYCCvND-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A35319">Prototype</a></sub>
 
 </td>
 
