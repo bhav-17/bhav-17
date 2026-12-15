@@ -147,12 +147,14 @@ LEARN → BUILD → BREAK → DEBUG → SHIP
 
 <td width="33%" valign="top" align="center">
 
-### 🚧 PROJECT 03
-**Coming soon**
+### 🚌 PROJECT 03
+**UniDash**
 
-<sub>`UI/UX` · `Figma`</sub>
+<sub>`UI/UX` · `Figma` · `Research`</sub>
 
-<sub>A design-meets-code build.</sub>
+<sub>A student mobility concept to compare public transit by cost, journey time, transfers and full door-to-door travel.</sub>
+
+<sub><a href="https://app.notion.com/p/4014abd4e7e280a9a462c76735e22acc">Case Study</a> · <a href="https://www.figma.com/design/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=0-1">Design</a> · <a href="https://www.figma.com/design/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=0-1&t=owH7YOdU21LyTyrD-1">Prototype</a></sub>
 
 </td>
 
