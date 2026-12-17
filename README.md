@@ -91,7 +91,7 @@ LEARN → BUILD → BREAK → DEBUG → SHIP
 
 ### LANGUAGES
 
-<img src="https://stats.pphat.top/icons?name=c,cpp,python,html,css,javascript&size=large&columns=6&effect=wave" alt="Programming languages and web technologies"/>
+<img src="https://stats.pphat.top/icons?name=c,cpp,python,html,css,javascript,mongodb&size=large&columns=6&effect=wave" alt="Programming languages and web technologies"/>
 
 <br><br>
 
