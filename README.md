@@ -1,316 +1,139 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111111,100:00F7FF&height=240&section=header&text=BHAVYA%20PRAKASH&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" alt="Bhavya Prakash banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,55:0B2630,100:00D9C5&height=220&section=header&text=BHAVYA%20PRAKASH&fontSize=56&fontColor=F4FAFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer%20%7C%20Builder&descAlignY=60&descSize=17&animation=fadeIn" alt="Bhavya Prakash — Computer Science Student, Developer and Builder" />
 
-<br>
+<a href="https://github.com/bhav-17"><img src="https://img.shields.io/badge/GitHub-bhav--17-111827?style=flat-square&logo=github" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/bhavya-prakash17/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:prakashbhavya.1720@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=%3E+Initializing+Bhavya.exe...;%3E+Loading+developer+mode...;%3E+Building+the+future...;%3E+while+(alive)+%7B+code()%3B+%7D" alt="Typing animation"/>
+<br />
 
-<br><br>
-
-<a href="https://github.com/bhav-17">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/bhavya-prakash17/">
-<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00F7FF" alt="LinkedIn"/>
-</a>
-<a href="mailto:prakashbhavya.1720@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00F7FF" alt="Email"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=bhav-17&label=PROFILE+VIEWS&color=00F7FF&style=flat" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/bhav-17?label=FOLLOWERS&style=flat&color=00F7FF&labelColor=000000" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/bhav-17?label=STARS&style=flat&color=00F7FF&labelColor=000000&affiliations=OWNER" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=bhav-17&label=Profile%20views&color=0e9f91&style=flat-square" alt="Profile views" />
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2" alt=""/>
+---
 
-<br>
+## About
 
-# `01` — WHO AM I?
+I'm a Computer Science student who enjoys turning ideas into useful software. I like working across the stack, exploring how products are designed and built, and learning by shipping projects.
+
+- Building practical products across web development and AI-powered workflows.
+- Interested in thoughtful UI, solid engineering, and solving real problems.
+- Learning continuously through open source, experimentation, and collaboration.
+
+**My approach:** Understand the problem → Build a useful first version → Test it → Improve it → Ship.
+
+---
+
+## Selected projects
+
+A few things I've been building:
 
 <table>
 <tr>
+<td width="50%" valign="top">
 
-<td width="55%" valign="top">
+### [IntervOS](https://github.com/bhav-17/IntervOS)
 
-### 👋 A LITTLE ABOUT ME
+**Placement preparation platform**
 
-I'm a **Computer Science student** turning curiosity into code and ideas into projects.
+A platform focused on helping students prepare for technical placements, with company-oriented practice and AI-assisted interview workflows.
 
-<br>
+**Stack:** Next.js · TypeScript · Supabase · Gemini
 
-🧑‍💻 **Developer in progress**  
-🎨 **UI/UX enthusiast**  
-💡 **Curious problem solver**  
-🚀 **Building skills, projects & experience**
-
-<br>
-
-### 💭 MY APPROACH
-
-```text
-LEARN → BUILD → BREAK → DEBUG → SHIP
-```
+[Live project](https://interv-os.vercel.app)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="45%" valign="top">
+### [DineOS](https://github.com/bhav-17/DineOS)
 
-### 🎯 CURRENT FOCUS
+**Restaurant operations SaaS**
 
-| | |
-|---|---|
-| 💻 **Building** | Web development projects |
-| 🎨 **Exploring** | UI/UX & frontend design |
-| 🐍 **Working with** | C++ & Python |
-| 🚀 **Growing through** | Projects & real-world experience |
+Building a restaurant-focused operating system with an emphasis on useful workflows, payments, and a maintainable product foundation.
+
+**Stack:** Next.js · TypeScript · Supabase · Razorpay
+
+[Live project](https://os-dine.vercel.app)
 
 </td>
-
 </tr>
-</table>
-
-<br>
-
-<div align="center">
-
-> ### **I don't just want to write code.**
-> ### **I want to turn ideas into things people can actually use.**
-
-</div>
-
----
-
-# `02` — TECH ARSENAL
-
-<div align="center">
-
-### LANGUAGES
-
-<img src="https://stats.pphat.top/icons?name=c,cpp,python,html,css,javascript,mongodb&size=large&columns=6&effect=wave" alt="Programming languages and web technologies"/>
-
-<br><br>
-
-### TOOLS & TECHNOLOGIES
-
-<img src="https://stats.pphat.top/icons?name=git,github,vscode,figma,linux&size=large&columns=5&effect=wave" alt="Tools and technologies"/>
-
-<br><br>
-</div>
-
----
-
-# `03` — FEATURED WORK
-
-<div align="center">
-
-> ### Projects I'm building and experimenting with.
-
-</div>
-
-<!--
-  HOW TO ADD A PROJECT: replace one "coming soon" card below with a real one, e.g.
-
-  <a href="https://github.com/bhav-17/YOUR-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=bhav-17&repo=YOUR-REPO&theme=radical&hide_border=true" />
-  </a>
--->
-
-<table>
 <tr>
+<td width="50%" valign="top">
 
-<td width="33%" valign="top" align="center">
+### [MyMeet](https://github.com/bhav-17/MyMeet)
 
-### 🚧 PROJECT 01
-**Coming soon**
+**Student-oriented meeting platform**
 
-<sub>`HTML` · `CSS` · `JS`</sub>
+A meeting experience designed around student communities, with its own identity and host controls.
 
-<sub>A web project in progress.</sub>
+**Stack:** Web · React Native · Real-time
 
-</td>
-
-<td width="33%" valign="top" align="center">
-
-### 🚧 PROJECT 02
-**Coming soon**
-
-<sub>`C++` · `Python`</sub>
-
-<sub>Experiments in problem solving.</sub>
+[Visit MyMeet](https://mymeet.infiniq.live)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="33%" valign="top" align="center">
+### [PashuVaani](https://github.com/bhav-17/PashuVaani)
 
-### 🚌 PROJECT 03
-**UniDash**
+**Voice-first livestock logging**
 
-<sub>`UI/UX` · `Figma` · `Research`</sub>
+A hackathon project exploring a more accessible way to record and manage livestock-related information through voice-led interactions.
 
-<sub>A student mobility concept to compare public transit by cost, journey time, transfers and full door-to-door travel.</sub>
-
-<sub><a href="https://app.notion.com/p/4014abd4e7e280a9a462c76735e22acc">Case Study</a> · <a href="https://www.figma.com/design/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=0-1">Design</a> · <a href="https://www.figma.com/proto/RbozOd5Vv8xvAA7syKkO6q/UniDash-%E2%80%94-Student-Transportation-UX-Case-Study?node-id=5-35319&t=h59dlGyQozYCCvND-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=5%3A35319">Prototype</a></sub>
+**Stack:** Python · AI · Voice UX
 
 </td>
-
 </tr>
 </table>
 
-<div align="center">
-
-```text
-Currently building and refining. The best work will appear here.
-```
-
-<a href="https://github.com/bhav-17?tab=repositories">
-<img src="https://img.shields.io/badge/BROWSE%20ALL%20REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=00F7FF" alt="All repositories"/>
-</a>
-
-</div>
+More experiments and repositories: **[github.com/bhav-17?tab=repositories](https://github.com/bhav-17?tab=repositories)**
 
 ---
 
-# `04` — GITHUB ACTIVITY
+## Tech stack
 
-<div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/bhav-17/bhav-17/comet-graph/comet.svg?cache=2"
-  alt="Cinematic Comet Contribution Graph"
-  width="100%"
-/>
-
-</div>
-
----
-
-# `05` — GITHUB STATS
-
-<div align="center">
-
-<img
-  src="https://stats.pphat.top/stats?username=bhav-17&theme=tokyonight&avatar_mode=radar&show_icons=true"
-  alt="GitHub statistics"
-/>
-
-<br><br>
-
-<img
-  src="https://stats.pphat.top/languages?username=bhav-17&type=card&theme=tokyonight&show_info=true"
-  height="190"
-  alt="Most used programming languages"
-/>
-
-<br><br>
-
-<img
-  src="https://stats.pphat.top/graph?username=bhav-17&animate=wave&theme=aurora"
-  width="100%"
-  alt="Animated GitHub contribution graph"
-/>
-
-<br><br>
-
-</div>
-
----
-
-# `06` — GITHUB BADGES
-
-<div align="center">
-
-<img
-  src="https://stats.pphat.top/badges?username=bhav-17&name=repositories,total-commits,total-issues,total-pull-requests,total-code-reviews,total-contributors&column=3&theme=ocean&size=medium&p=12"
-  alt="GitHub profile achievement badges"
-/>
-
-</div>
-
----
-
-# `06` — CONTRIBUTION DNA
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/bhav-17/bhav-17/output/dna-contribution.svg?v=2"
-    alt="GitHub Contribution DNA"
-    width="100%"/>
+### Languages
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js" alt="C, C++, Python, HTML, CSS and JavaScript" />
 </p>
 
+### Frameworks, tools & platforms
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind,django,supabase,git,github,figma,vscode" alt="React, Next.js, Node.js, Express, MongoDB, Tailwind CSS, Django, Supabase, Git, GitHub, Figma and VS Code" />
+</p>
+
+Currently strengthening my foundations in **data structures and algorithms**, backend development, and building reliable full-stack applications.
+
 ---
 
-# `07` — THE PROCESS
+## GitHub activity
 
 <div align="center">
 
-```text
- ┌──────┐   ┌──────────┐   ┌────────┐   ┌───────┐
- │ IDEA │ → │ RESEARCH │ → │ DESIGN │ → │ BUILD │
- └──────┘   └──────────┘   └────────┘   └───┬───┘
-                                            ↓
- ┌──────┐   ┌───────┐   ┌───────┐   ┌───────────┐
- │ SHIP │ ← │ DEBUG │ ← │ TEST  │ ← │  ITERATE  │
- └──────┘   └───────┘   └───────┘   └───────────┘
-```
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bhav-17&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9C5&icon_color=00D9C5&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhav-17&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9C5&text_color=C9D1D9" alt="Most used languages" />
 
-> `Progress > perfection.`
+<br />
+
+<img src="https://streak-stats.demolab.com?user=bhav-17&hide_border=true&background=0D1117&ring=00D9C5&fire=00D9C5&currStreakLabel=00D9C5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-# `08` — TERMINAL
+## Let's connect
 
-```bash
-┌──(bhavya㉿github)-[~/life]
-└─$ ./build_future.sh
+I'm always happy to connect with people who enjoy building, learning, and sharing ideas. Feel free to reach out about collaborations, open-source projects, or interesting problems.
 
-[+] Initializing...
-[+] Learning...
-[+] Building...
-[+] Experimenting...
-[+] Debugging...
-[+] Improving...
-[+] Shipping...
-
-████████████████████████████████ 100%
-
-✓ Future successfully compiled.
-```
-
----
-
-# `09` — CONNECT
+<p align="center">
+<a href="mailto:prakashbhavya.1720@gmail.com">Email</a> ·
+<a href="https://www.linkedin.com/in/bhavya-prakash17/">LinkedIn</a> ·
+<a href="https://github.com/bhav-17">GitHub</a>
+</p>
 
 <div align="center">
-
-### 📩 LET'S BUILD SOMETHING
-
-Open to collaborations, learning opportunities and interesting ideas.
-
-<br>
-
-<table>
-<tr>
-<td align="center"><b>📧 Mail</b></td>
-<td><a href="mailto:prakashbhavya.1720@gmail.com">prakashbhavya.1720@gmail.com</a></td>
-</tr>
-<tr>
-<td align="center"><b>🐙 GitHub</b></td>
-<td><a href="https://github.com/bhav-17">bhav-17</a></td>
-</tr>
-<tr>
-<td align="center"><b>💼 LinkedIn</b></td>
-<td><a href="https://www.linkedin.com/in/bhavya-prakash17/">bhavya-prakash17</a></td>
-</tr>
-</table>
-
-<br>
+<sub>Keep learning. Keep building. Make it useful.</sub>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:111111,100:000000&height=120&section=footer" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9C5,55:0B2630,100:07111F&height=100&section=footer" alt="" />
