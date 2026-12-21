@@ -1,137 +1,108 @@
-<div align="center">
-  <img src="assets/profile-hero.svg" width="100%" alt="Bhavya Prakash — Code with intent. Build with curiosity." />
-</div>
-
-<br />
-
-<div align="center">
+# Bhavya Prakash
 
 **Computer Science Student · Developer · Builder**
 
-I’m interested in the space where engineering meets imagination —  
-turning rough ideas into software that feels thoughtful, useful, and alive.
+I turn curious ideas into working software.  
+Interested in the engineering behind useful products — how they’re designed, built, and made reliable.
 
-<a href="https://www.linkedin.com/in/bhavya-prakash17/">LET'S CONNECT ↗</a> &nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="mailto:prakashbhavya.1720@gmail.com">SAY HELLO ↗</a>
-
-</div>
-
-<br />
+[GitHub](https://github.com/bhav-17) · [LinkedIn](https://www.linkedin.com/in/bhavya-prakash17/) · [Email](mailto:prakashbhavya.1720@gmail.com)
 
 ---
 
-<h2 align="center">Things I've put into the world</h2>
-<p align="center">Four different problems. Four attempts to make something better.</p>
+## Selected work
+
+A few things I’ve helped bring to life.
 
 <table>
 <tr>
-<td width="50%" valign="top" bgcolor="#101923">
-<br />
-<p align="center"><sub>01 &nbsp; / &nbsp; INTERVIEW PREPARATION</sub></p>
-<h2 align="center">IntervOS</h2>
-<p align="center"><i>Practice with purpose. Walk in prepared.</i></p>
-<p align="center">A placement-prep platform built around company-focused practice and AI-assisted technical interview workflows.</p>
-<p align="center"><a href="https://interv-os.vercel.app">EXPLORE INTERVOS ↗</a> &nbsp; · &nbsp; <a href="https://github.com/bhav-17/IntervOS">SOURCE</a></p>
-<br />
+<td width="38%" valign="top">
+
+### 01 — IntervOS
+
+**Prepare for the interview, not just the question.**
+
+A placement-preparation platform built around company-focused practice and AI-assisted technical interview workflows.
+
+[Repository ↗](https://github.com/bhav-17/IntervOS)  
+[Live product ↗](https://interv-os.vercel.app)
+
 </td>
-<td width="50%" valign="top" bgcolor="#18202a">
-<br />
-<p align="center"><sub>02 &nbsp; / &nbsp; RESTAURANT OPERATIONS</sub></p>
-<h2 align="center">DineOS</h2>
-<p align="center"><i>Less operational friction. More room to grow.</i></p>
-<p align="center">A restaurant SaaS project bringing practical workflows, management, and payment infrastructure into one workspace.</p>
-<p align="center"><a href="https://os-dine.vercel.app">EXPLORE DINEOS ↗</a> &nbsp; · &nbsp; <a href="https://github.com/bhav-17/DineOS">SOURCE</a></p>
-<br />
+<td width="62%" valign="top">
+
+### 02 — DineOS
+
+**A calmer operating layer for restaurants.**
+
+A restaurant SaaS project exploring how day-to-day operations, payments, and management workflows can live in one connected workspace.
+
+[Repository ↗](https://github.com/bhav-17/DineOS)  
+[Live product ↗](https://os-dine.vercel.app)
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" bgcolor="#18202a">
-<br />
-<p align="center"><sub>03 &nbsp; / &nbsp; STUDENT COMMUNITIES</sub></p>
-<h2 align="center">MyMeet</h2>
-<p align="center"><i>Make the room. Bring your people.</i></p>
-<p align="center">A student-first meeting platform with custom host controls and a consistent experience across web and mobile.</p>
-<p align="center"><a href="https://mymeet.infiniq.live">ENTER MYMEET ↗</a> &nbsp; · &nbsp; <a href="https://github.com/bhav-17/MyMeet">SOURCE</a></p>
-<br />
-</td>
-<td width="50%" valign="top" bgcolor="#101923">
-<br />
-<p align="center"><sub>04 &nbsp; / &nbsp; VOICE-FIRST ACCESSIBILITY</sub></p>
-<h2 align="center">PashuVaani</h2>
-<p align="center"><i>Let the record speak for itself.</i></p>
-<p align="center">A hackathon-built voice-first livestock logging concept exploring simpler, more accessible everyday record-keeping.</p>
-<p align="center"><a href="https://github.com/bhav-17/PashuVaani">EXPLORE THE BUILD ↗</a></p>
-<br />
-</td>
-</tr>
-</table>
+<td width="38%" valign="top">
 
-<br />
+### 03 — MyMeet
 
----
+**A meeting space shaped around students.**
 
-<h2 align="center">My current creative toolkit</h2>
-<div align="center">
-  <p><b>LANGUAGES</b></p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css&theme=dark" alt="C, C++, Python, JavaScript, HTML and CSS" />
-  <br /><br />
-  <p><b>WEB & PRODUCT ENGINEERING</b></p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind,django,supabase&theme=dark" alt="React, Next.js, Node.js, Express, MongoDB, Tailwind, Django and Supabase" />
-  <br /><br />
-  <p><b>THE WORKBENCH</b></p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark" alt="Git, GitHub, Figma and VS Code" />
-</div>
+A student-oriented meeting platform with custom host controls and a consistent experience across web and mobile.
 
-<p align="center">Currently going deeper into data structures, backend engineering, and building reliable products end to end.</p>
-
-<br />
-
----
-
-<table>
-<tr>
-<td width="52%" valign="top">
-
-<h2>What pulls me in</h2>
-
-**The product question**  
-Who is this for, and what gets easier when it exists?
-
-**The engineering question**  
-How do we make it work reliably, not just in the happy path?
-
-**The craft question**  
-Can this be clearer, faster, simpler, or more delightful?
+[Repository ↗](https://github.com/bhav-17/MyMeet)  
+[Live product ↗](https://mymeet.infiniq.live)
 
 </td>
-<td width="48%" valign="middle" bgcolor="#17232b">
+<td width="62%" valign="top">
 
-<div align="center">
+### 04 — PashuVaani
 
-### A thought I build by
+**Giving everyday records a voice.**
 
-<br />
+A voice-first livestock logging concept built during a hackathon, exploring more accessible ways to capture routine information.
 
-<h2>Make the complex<br />feel simple.</h2>
-
-<br />
-
-<sub>Good software is felt<br />as much as it is understood.</sub>
-
-</div>
+[Explore the project ↗](https://github.com/bhav-17/PashuVaani)
 
 </td>
 </tr>
 </table>
 
-<br />
+---
 
-<div align="center">
+## How I work
 
-**Have a good problem? I’m always up for a conversation.**
+I’m drawn to the full shape of a product: understanding the problem, making the interface feel considered, connecting the systems behind it, and staying with the details until the experience makes sense.
 
-<a href="https://www.linkedin.com/in/bhavya-prakash17/">LINKEDIN ↗</a> &nbsp; · &nbsp;
-<a href="mailto:prakashbhavya.1720@gmail.com">EMAIL ↗</a> &nbsp; · &nbsp;
-<a href="https://github.com/bhav-17">REPOSITORIES ↗</a>
+| I care about | What that means in practice |
+|:--|:--|
+| **Useful over impressive** | Build for a real need, not just a flashy demo. |
+| **Clarity** | Keep interfaces, code, and decisions understandable. |
+| **Ownership** | Follow a feature through implementation, edge cases, and release. |
+| **Iteration** | Ship, learn from what breaks, and improve it. |
 
-</div>
+## Current toolkit
+
+**Languages**  
+C · C++ · Python · JavaScript · HTML · CSS
+
+**Web & backend**  
+React · Next.js · Node.js · Express · MongoDB · Tailwind CSS · Django · Supabase
+
+**Tools**  
+Git · GitHub · Figma · VS Code
+
+Currently strengthening my data structures and algorithms, backend fundamentals, and ability to design dependable software.
+
+---
+
+## Outside the code
+
+I’m interested in the overlap between **software engineering, product thinking, and applied AI**. I enjoy learning by building, collaborating with people who care about craft, and taking on problems that make me stretch beyond what I already know.
+
+If you’re building something thoughtful or want to exchange ideas, reach out.
+
+**[Let’s connect on LinkedIn ↗](https://www.linkedin.com/in/bhavya-prakash17/)** · [Send an email ↗](mailto:prakashbhavya.1720@gmail.com)
+
+---
+
+<sub>Open to interesting collaborations, early-stage ideas, and learning from people who build.</sub>
