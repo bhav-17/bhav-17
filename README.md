@@ -105,7 +105,7 @@ LEARN → BUILD → BREAK → DEBUG → SHIP
 
 <img src="https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark" alt="Git, GitHub, Figma and VS Code" />
 
-</div>
+</div> <br> <br>
 
 I'm actively sharpening my DSA foundations, backend engineering, and ability to take a product from a rough idea to a dependable release.
 
