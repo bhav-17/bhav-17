@@ -1,7 +1,6 @@
 <div align="center">
 
-<h1 align="center">BHAVYA PRAKASH</h1>
-<p align="center"><strong>Computer Science Student · Developer · Builder</strong></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07131A,45:075E59,100:00D9B8&text=BHAVYA%20PRAKASH&fontColor=E9FFFC&fontSize=58&fontAlignY=40&desc=COMPUTER%20SCIENCE%20STUDENT%20%C2%B7%20DEVELOPER%20%C2%B7%20BUILDER&descSize=13&descAlignY=60&animation=fadeIn&section=header" alt="Bhavya Prakash — Computer Science Student, Developer, Builder" />
 
 <br />
 
