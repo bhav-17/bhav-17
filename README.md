@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050A12,35:10242B,70:075E59,100:00E5C3&text=BHAVYA%20PRAKASH&fontColor=E9FFFC&fontSize=62&fontAlignY=43&desc=AN%20ENGINEER%20IN%20THE%20MAKING.%20A%20BUILDER%20BY%20INSTINCT.&descSize=13&descAlignY=63&animation=fadeIn" alt="Bhavya Prakash — Builder's log" />
+<h1 align="center">BHAVYA PRAKASH</h1>
+<p align="center"><strong>Computer Science Student · Developer · Builder</strong></p>
 
 <br />
 
@@ -231,6 +232,5 @@ Have a thoughtful project, an interesting problem, or an idea worth testing? I'd
 <code>END OF TRANSMISSION</code><br />
 <sub>Still curious. Still building. Not finished.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&height=120&color=0:00E5C3,50:075E59,100:050A12&section=footer" alt="" />
 
 </div>
