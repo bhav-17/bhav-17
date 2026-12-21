@@ -89,18 +89,25 @@ LEARN → BUILD → BREAK → DEBUG → SHIP
 
 <div align="center">
 
-### LANGUAGES
+**LANGUAGES — the raw material**
 
-<img src="https://stats.pphat.top/icons?name=c,cpp,python,html,css,javascript,mongodb&size=large&columns=6&effect=wave" alt="Programming languages and web technologies"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js&theme=dark" alt="C, C++, Python, HTML, CSS and JavaScript" />
 
-<br><br>
+<br /><br />
 
-### TOOLS & TECHNOLOGIES
+**BUILDING BLOCKS — frameworks & platforms**
 
-<img src="https://stats.pphat.top/icons?name=git,github,vscode,figma,linux&size=large&columns=5&effect=wave" alt="Tools and technologies"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind,django,supabase&theme=dark" alt="React, Next.js, Node.js, Express, MongoDB, Tailwind CSS, Django and Supabase" />
 
-<br><br>
+<br /><br />
+
+**DAILY BENCH — tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode&theme=dark" alt="Git, GitHub, Figma and VS Code" />
+
 </div>
+
+I'm actively sharpening my DSA foundations, backend engineering, and ability to take a product from a rough idea to a dependable release.
 
 ---
 
